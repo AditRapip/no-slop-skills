@@ -1,0 +1,114 @@
+<!doctype html>
+<!--
+  16:9 slide template, "company wall calendar" register: black header bar on every slide, white paper,
+  big numbers, exactly one red phrase per slide, hairline rules instead of cards.
+
+  Fonts: self-host them. Example with Fontsource:
+    npm i @fontsource/archivo @fontsource/atkinson-hyperlegible
+    copy the latin-*-normal.woff2 files you use into ./fonts/
+  Until then the system fallbacks render.
+
+  Render:  node <no-slop-standard folder>/scripts/print-pdf.mjs slides.html deck.pdf --expect "Next step"
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deck title</title>
+<style>
+@font-face { font-family: Archivo; src: url(fonts/archivo-latin-700-normal.woff2) format("woff2"); font-weight: 700; }
+@font-face { font-family: "Atkinson Hyperlegible"; src: url(fonts/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2"); font-weight: 400; }
+@font-face { font-family: "Atkinson Hyperlegible"; src: url(fonts/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2"); font-weight: 700; }
+
+@page { size: 1280px 720px; margin: 0; }
+:root {
+  --ink: #141414; --ink-2: #4a4a4a; --paper: #ffffff; --rule: #d9d6cf; --accent: #c8102e;
+  --display: Archivo, "Arial Narrow", Arial, sans-serif;
+  --text: "Atkinson Hyperlegible", "Segoe UI", Arial, sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #e9e7e2; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.slide {
+  width: 1280px; height: 720px; background: var(--paper); color: var(--ink);
+  font-family: var(--text); font-size: 20px; line-height: 1.5;
+  display: grid; grid-template-rows: 56px 1fr; overflow: hidden;
+  margin: 24px auto; break-after: page;
+}
+@media print { html, body { background: var(--paper); } .slide { margin: 0; } }
+
+/* header bar: the "calendar" top strip, same on every slide */
+.bar { background: var(--ink); color: #fff; display: flex; align-items: center; justify-content: space-between; padding: 0 56px; font-size: 16px; }
+.bar b { font-family: var(--display); font-weight: 700; letter-spacing: .01em; }
+
+.body { padding: 48px 56px 40px; display: flex; flex-direction: column; gap: 28px; }
+h1 { font-family: var(--display); font-weight: 700; font-size: 56px; line-height: 1.05; letter-spacing: -.01em; max-width: 22ch; }
+h2 { font-family: var(--display); font-weight: 700; font-size: 40px; line-height: 1.1; max-width: 26ch; }
+.red { color: var(--accent); }            /* ONE per slide */
+.lede { font-size: 24px; color: var(--ink-2); max-width: 46ch; }
+p { max-width: 60ch; }
+
+.big { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: auto; }
+.big div { border-top: 3px solid var(--ink); padding-top: 12px; color: var(--ink-2); font-size: 18px; }
+.big b { display: block; font-family: var(--display); font-size: 64px; line-height: 1; color: var(--ink); font-variant-numeric: tabular-nums; }
+
+table { border-collapse: collapse; width: 100%; font-size: 20px; }
+th, td { text-align: left; padding: 12px 16px 12px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-family: var(--display); font-size: 16px; color: var(--ink-2); border-bottom: 2px solid var(--ink); }
+td.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+.shot { border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; }
+.shot img { display: block; width: 100%; }
+.foot { margin-top: auto; font-size: 14px; color: var(--ink-2); }
+</style>
+</head>
+<body>
+
+<section class="slide">
+  <div class="bar"><b>Company name</b><span>+00 000 0000 0000</span></div>
+  <div class="body">
+    <h1>Orders reach the warehouse in <span class="red">ten minutes</span>, not the next morning</h1>
+    <p class="lede">One sentence on who this is for and what changes for them.</p>
+    <div class="big">
+      <div><b>3</b>evenings a month saved on the recap</div>
+      <div><b>4 → 1</b>places an order passes through</div>
+      <div><b>2 wks</b>from first visit to a working trial</div>
+    </div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="bar"><b>Company name</b><span>+00 000 0000 0000</span></div>
+  <div class="body">
+    <h2>Today an order passes through <span class="red">four chats and a notebook</span></h2>
+    <table>
+      <tr><th>Step</th><th>Where it happens today</th><th>What goes wrong</th></tr>
+      <tr><td>Sales takes the order</td><td>Chat with the customer</td><td>Price typed from memory</td></tr>
+      <tr><td>Admin checks stock</td><td>Phone call to the warehouse</td><td>Stock already promised to someone else</td></tr>
+      <tr><td>Warehouse ships</td><td>Paper delivery note</td><td>Note lost, invoice late</td></tr>
+    </table>
+    <p class="foot">Source: interview with the operations admin, [date].</p>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="bar"><b>Company name</b><span>+00 000 0000 0000</span></div>
+  <div class="body split">
+    <div>
+      <h2>A distributor like yours cut the recap to <span class="red">one hour</span></h2>
+      <p style="margin-top:24px">What they had, what we changed, and the number afterwards, in three short sentences.</p>
+    </div>
+    <div class="shot"><img src="shots/example.png" alt="The order screen used by the sales team"></div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="bar"><b>Company name</b><span>+00 000 0000 0000</span></div>
+  <div class="body">
+    <h2>Next step: a <span class="red">30-minute look</span> at your current order flow</h2>
+    <p class="lede">We bring nothing to install. You show us how an order moves today; we show you what would change first.</p>
+    <p class="foot">Name · role · phone · email</p>
+  </div>
+</section>
+
+</body>
+</html>
