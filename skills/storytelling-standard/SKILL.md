@@ -1,11 +1,13 @@
 ---
-name: no-slop-standard
-description: The shared working standard behind every make-* skill in this repo. How to write and design client-facing material (decks, guides, webinar kits, feedback replies, tutorial videos) that a person with good taste accepts on the first try - audience first, the requester's words as the reference, claims checked against the source of truth, anti-slop writing and visual rules, and quality gates before saying "done". Load it before producing any document, deck, or video meant for someone other than the user, or when the user says "no AI slop", "jangan AI slop", "make it human", "bikin lebih manusiawi", "polish this", or "is this ready to send?".
+name: storytelling-standard
+description: The shared storytelling standard behind every make-* skill in this repo. How to tell a reader a clear story with client-facing material (decks, guides, webinar kits, feedback replies, tutorial videos) that a person with good taste accepts on the first try - audience first, the requester's words as the reference, claims checked against the source of truth, anti-slop writing and visual rules, and quality gates before saying "done". Load it before producing any document, deck, or video meant for someone other than the user, or when the user says "make it tell a story", "storytelling", "no AI slop", "jangan AI slop", "make it human", "bikin lebih manusiawi", "polish this", or "is this ready to send?".
 ---
 
-# No-slop standard
+# Storytelling standard
 
-This is a working standard, not a style preference. It came out of months of client work where every
+Every make-* skill tells someone a story: a deck walks a buyer to a decision, a guide walks a user through a task, a
+feedback reply walks a client from "I asked" to "I can see it's done", a video walks a viewer through one job.
+This standard is what keeps that story clear and believable. It is a working standard, not a style preference. It came out of months of client work where every
 defect the reviewer found by themselves cost a full rework round and some of their trust. The bar is
 simple: **the first version you hand over is ready to send.** The reviewer is not your QA.
 

@@ -6,7 +6,7 @@ description: Build a pitch deck (sales pitch to a client, company/team portfolio
 # Make a pitch deck
 
 A pitch deck has one job: get a specific person to take one specific next step. Everything below serves
-that. Load `no-slop-standard` first (it ships in the same repo). Its writing, visual, and gate rules
+that. Load `storytelling-standard` first (it ships in the same repo). Its writing, visual, and gate rules
 apply here.
 
 ## Step 1: Audience brief (5 lines, before anything else)
@@ -46,7 +46,7 @@ See [references/storylines.md](references/storylines.md) for sales, portfolio, a
 
 ## Step 3: Pick the visual register
 
-Name a physical object the reader already trusts and design like it (see no-slop-standard
+Name a physical object the reader already trusts and design like it (see storytelling-standard
 `references/visual.md`). Example that worked for owners of conventional businesses: a **company wall
 calendar**, with a black header bar carrying the company name and phone number on every slide, white
 paper, numbers at 60 px and up, **one red phrase per slide**, and tables with hairline rules instead of cards.
@@ -70,7 +70,7 @@ accent, print CSS ready.
 - Two languages: write the primary language first, then rewrite the second one. Produce one PDF per
   language.
 - Render: `node "$NS/scripts/print-pdf.mjs" deck.html deck.pdf --expect "<a headline>"`, where `$NS` is
-  the installed no-slop-standard folder (setup in its `references/render-pdf.md`).
+  the installed storytelling-standard folder (setup in its `references/render-pdf.md`).
 
 ## Step 5: Gates (all before handing over)
 

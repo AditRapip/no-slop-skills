@@ -7,7 +7,7 @@ description: Turn a round of client feedback (a document, a spreadsheet, screens
 
 A feedback reply proves to the client that they were heard, item by item, and that each claim holds when
 they open the system themselves. It fails when an item is missing, when it asks something the client
-already answered, or when it describes a fix that isn't live yet. Load `no-slop-standard` first.
+already answered, or when it describes a fix that isn't live yet. Load `storytelling-standard` first.
 
 ## Step 1: Read everything before planning
 
@@ -89,9 +89,9 @@ Build a three-way table and pass every row:
 | Reply → live | Every claim is true on the live system now. Anything true only locally: deploy or remove the claim |
 | Live → reply | Nothing the client will notice changed without being mentioned; live build id recorded |
 
-Then run the no-slop gates (eye test of every page, phone check, slop scan, no prices, no internal names).
+Then run the storytelling-standard gates (eye test of every page, phone check, slop scan, no prices, no internal names).
 
-Hand the PDF to the user with a short cover message in their voice (no-slop-standard SKILL.md, *Handing
+Hand the PDF to the user with a short cover message in their voice (storytelling-standard SKILL.md, *Handing
 it over*): what's inside, which item to look at first, how to try it, and one concrete question.
 
 ## Report to the user

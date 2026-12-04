@@ -7,7 +7,7 @@ description: Produce narrated screen-recorded tutorial videos of an app (one per
 
 Viewers forgive a plain video. They don't forgive a voice that mispronounces their product, a frame frozen
 for fifteen seconds, a highlight pointing at the wrong button, or a file that won't play on their phone.
-Every one of those has happened. Each item below exists to stop one of them. Load `no-slop-standard` first.
+Every one of those has happened. Each item below exists to stop one of them. Load `storytelling-standard` first.
 
 ## Decide the cut (ask once, then commit)
 
@@ -94,7 +94,7 @@ file is too big, use a two-pass encode to a target bitrate. Don't drop the resol
 
 ### 5. Eye test and phone test
 
-- Contact sheet of the finished video, one frame every ~5 s (no-slop-standard `scripts/contact-sheet.py`).
+- Contact sheet of the finished video, one frame every ~5 s (storytelling-standard `scripts/contact-sheet.py`).
   Look at all of it: highlight on the right element, side panel matches the screen, no loading screens, no
   leftover dialogs, numbers on screen = numbers in narration. This is where wrong highlights get caught.
   They pass every automated gate.

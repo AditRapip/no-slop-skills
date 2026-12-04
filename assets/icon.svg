@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="t">
+  <title id="t">storytelling-skills: a story arc rising out of an open book</title>
+  <rect width="512" height="512" rx="112" fill="#F4EFE6"/>
+  <g stroke="#1F2A44" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- open book -->
+    <path d="M256 426 C206 404 146 400 84 410 L84 346" stroke-width="10"/>
+    <path d="M256 426 C306 404 366 400 428 410 L428 346" stroke-width="10"/>
+    <path d="M256 410 C210 388 150 382 96 392 L96 330 C150 320 210 326 256 348 Z" fill="#FFFFFF" stroke-width="10"/>
+    <path d="M256 410 C302 388 362 382 416 392 L416 330 C362 320 302 326 256 348 Z" fill="#FFFFFF" stroke-width="10"/>
+    <g stroke-width="7" opacity=".35">
+      <path d="M122 356 Q182 346 230 368"/><path d="M122 376 Q182 366 230 388"/>
+      <path d="M390 356 Q330 346 282 368"/><path d="M390 376 Q330 366 282 388"/>
+    </g>
+    <!-- story arc: setup, rising action, climax, resolution -->
+    <path d="M124 300 Q205 282 250 170 Q280 110 310 118 Q345 128 372 200 Q385 236 404 240" stroke="#D9653B" stroke-width="12" stroke-dasharray="2 22"/>
+  </g>
+  <circle cx="124" cy="300" r="11" fill="#D9653B"/>
+  <!-- a slide on the way up -->
+  <g stroke="#1F2A44" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="160" y="232" width="72" height="52" rx="9" fill="#FFFFFF"/>
+    <path d="M178 270 V260 M196 270 V250 M214 270 V256" stroke="#D9653B"/>
+  </g>
+  <!-- the payoff -->
+  <path d="M283 84 L291.8 109.9 L317.2 110.9 L297.3 126.6 L304.2 151.1 L283 137 L261.8 151.1 L268.7 126.6 L248.8 110.9 L274.2 109.9 Z"
+        fill="#E8B04B" stroke="#1F2A44" stroke-width="8" stroke-linejoin="round"/>
+  <!-- ending: the video plays -->
+  <circle cx="410" cy="240" r="32" fill="#1F2A44"/>
+  <path d="M400 224 L428 240 L400 256 Z" fill="#F4EFE6" stroke="#F4EFE6" stroke-width="4" stroke-linejoin="round"/>
+</svg>

@@ -5,7 +5,7 @@ Chromium, then look at the result. HTML gives full control over type and layout,
 Unlike a slide tool export, you can rebuild it with one command after every change.
 
 The scripts live in this skill's `scripts/` folder. Below, `$NS` stands for that skill's folder, e.g.
-`~/.claude/skills/no-slop-standard` or `.claude/skills/no-slop-standard`.
+`~/.claude/skills/storytelling-standard` or `.claude/skills/storytelling-standard`.
 
 ## Setup (once per project folder)
 

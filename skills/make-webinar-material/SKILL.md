@@ -6,7 +6,7 @@ description: Build a complete webinar or talk kit that sounds like a person, not
 # Make webinar material
 
 A webinar is a spoken event with slides, not slides with a voice-over. The audience listens and glances at
-the screen. Build everything around what the speaker says. Load `no-slop-standard` first.
+the screen. Build everything around what the speaker says. Load `storytelling-standard` first.
 
 ## Step 1: Event brief
 
@@ -58,7 +58,7 @@ Start from the make-pitch-deck template (`make-pitch-deck/templates/slides.html`
 screen share:
 
 - Shared screens are often viewed at 720p or in a small window, so double the type floors from
-  no-slop-standard: body ≥ 32 px at 1280 width, captions ≥ 28 px, headline ≥ 56 px.
+  storytelling-standard: body ≥ 32 px at 1280 width, captions ≥ 28 px, headline ≥ 56 px.
 - One idea per slide. Few words. The speaker says the sentence and the slide shows the evidence (number,
   screenshot, short quote).
 - Keep the progress cue quiet: a small "Part 2 of 3" in the footer, not big decorative numbers.
@@ -83,7 +83,7 @@ screen share:
   prompt templates shown, links, and the next step. People should be able to use it without watching
   the recording.
 - **Follow-up message:** recording link, handout, one concrete next step, one question that invites a
-  reply. Use the short cover-message pattern from no-slop-standard.
+  reply. Use the short cover-message pattern from storytelling-standard.
 
 ## Step 7: Gates
 

@@ -1,8 +1,12 @@
-# no-slop-skills
+<p align="center"><img src="assets/icon.png" alt="An open book with a story arc rising out of it, passing a slide and a star and ending at a play button" width="160"></p>
 
-Claude Code skills for making material that other people will read, watch, or follow: pitch decks, webinar
-kits, user guides, client feedback replies, and tutorial videos. The goal is a result a reviewer with good
-taste accepts **on the first send**, with no rework round to strip out the AI look.
+# storytelling-skills
+
+Claude Code skills for telling a reader a clear story with the material you hand over: pitch decks, webinar
+kits, user guides, client feedback replies, and tutorial videos. A deck walks a buyer to a decision, a guide
+walks a user through a task, a feedback reply walks a client from "I asked" to "I can see it's done", a video
+walks a viewer through one job. The goal is a result a reviewer with good taste accepts **on the first
+send**, with no rework round to strip out the AI look.
 
 *Bahasa Indonesia ada di bawah.*
 
@@ -10,25 +14,25 @@ taste accepts **on the first send**, with no rework round to strip out the AI lo
 
 | Skill | Use it for | Main output |
 |---|---|---|
-| [`no-slop-standard`](skills/no-slop-standard/SKILL.md) | The working standard the other skills share: writing rules, visual rules, quality gates, rendering | Rules + `print-pdf.mjs` + `contact-sheet.py` |
+| [`storytelling-standard`](skills/storytelling-standard/SKILL.md) | The working standard the other skills share: writing rules, visual rules, quality gates, rendering | Rules + `print-pdf.mjs` + `contact-sheet.py` |
 | [`make-pitch-deck`](skills/make-pitch-deck/SKILL.md) | Sales pitch, team/company portfolio, investor deck, tender capability deck | 16:9 HTML → PDF, NOTES.md, DESIGN.md |
 | [`make-webinar-material`](skills/make-webinar-material/SKILL.md) | Webinar, talk, workshop, online class | Run sheet, slides, speaker notes, demo script + fallback, invite, recap handout, follow-up |
 | [`make-user-guide`](skills/make-user-guide/SKILL.md) | Guides for the people who use an app: one chapter per role, cross-role tutorial | A4 PDF with real screenshots, claim audit against the code |
 | [`make-feedback-reply`](skills/make-feedback-reply/SKILL.md) | Replying to a round of client feedback, point by point | PDF: quote → status → what changed → live proof → what else it affects |
 | [`make-tutorial-video`](skills/make-tutorial-video/SKILL.md) | Narrated screen-recording tutorials, per feature or end-to-end | MP4 that's safe for WhatsApp and passes 6 automated gates |
 
-Every `make-*` skill loads `no-slop-standard` first, so install them together.
+Every `make-*` skill loads `storytelling-standard` first, so install them together.
 
 ## Install
 
 ```bash
 # all skills, into the current project
-npx skills add AditRapip/no-slop-skills
+npx skills add AditRapip/storytelling-skills
 
 # or by hand: copy the folders you want
-git clone https://github.com/AditRapip/no-slop-skills
-cp -r no-slop-skills/skills/* ~/.claude/skills/        # every project
-# or: cp -r no-slop-skills/skills/* .claude/skills/   # this project only
+git clone https://github.com/AditRapip/storytelling-skills
+cp -r storytelling-skills/skills/* ~/.claude/skills/        # every project
+# or: cp -r storytelling-skills/skills/* .claude/skills/   # this project only
 ```
 
 Then type `/make-pitch-deck`, `/make-user-guide`, and so on in Claude Code. Or just ask ("make a user guide
@@ -43,7 +47,7 @@ Requirements:
 
 ## The standard, in one minute
 
-The full version is in [`skills/no-slop-standard/SKILL.md`](skills/no-slop-standard/SKILL.md). The core:
+The full version is in [`skills/storytelling-standard/SKILL.md`](skills/storytelling-standard/SKILL.md). The core:
 
 1. **Know the reader** before the first sentence: who, on what device, for how long, and what they should do next.
 2. **The requester's document is the reference.** Follow it literally. Your own ideas are labelled *suggestion*.
@@ -68,16 +72,16 @@ details were removed. What's left is the part that applies anywhere.
 
 ## Bahasa Indonesia
 
-Kumpulan skill Claude Code untuk membuat materi yang dibaca, ditonton, atau diikuti orang lain: pitch deck,
+Kumpulan skill Claude Code untuk bercerita dengan jelas lewat materi yang dibaca, ditonton, atau diikuti orang lain: pitch deck,
 materi webinar, panduan pengguna, balasan feedback klien, dan video tutorial. Sasarannya hasil yang
 **langsung diterima** oleh reviewer yang punya selera bagus, tanpa putaran revisi hanya untuk membuang
 kesan "AI slop".
 
-**Cara pakai:** pasang dengan `npx skills add AditRapip/no-slop-skills`, lalu ketik `/make-pitch-deck`,
+**Cara pakai:** pasang dengan `npx skills add AditRapip/storytelling-skills`, lalu ketik `/make-pitch-deck`,
 `/make-webinar-material`, `/make-user-guide`, `/make-feedback-reply`, atau `/make-tutorial-video`. Bisa juga
 langsung minta, misalnya "buatkan panduan pengguna untuk aplikasi ini". Skill ditulis dalam bahasa Inggris
 supaya bisa dipakai siapa saja, tetapi mendukung materi berbahasa Indonesia. Aturan khususnya ada di
-[`writing.md`](skills/no-slop-standard/references/writing.md): tulis langsung, jangan terjemahan; angka
+[`writing.md`](skills/storytelling-standard/references/writing.md): tulis langsung, jangan terjemahan; angka
 pakai titik ribuan, "jt", dan "miliar"; untuk suara TTS, kalimat tidak diawali kata Inggris.
 
 **Inti standar kerjanya:**

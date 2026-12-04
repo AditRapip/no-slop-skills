@@ -7,7 +7,7 @@ description: Produce a user guide for a web or mobile app that staff can follow 
 
 A guide is trusted when what it says happens is exactly what happens on screen. The most common failure
 isn't layout. It's a rule written from memory ("only the owner can approve returns") that the code
-doesn't actually enforce. So this skill puts the **claim audit** at the centre. Load `no-slop-standard` first.
+doesn't actually enforce. So this skill puts the **claim audit** at the centre. Load `storytelling-standard` first.
 
 ## What to produce
 
@@ -77,7 +77,7 @@ Each step:
 - Start with a verb. Use the exact UI label in bold. Say what happens after.
 - One "Keep in mind" box per step at most, only for rules the reader would otherwise break.
 - Leave out demo-only settings and developer switches. They aren't features.
-- Write in the reader's language directly (see no-slop-standard `writing.md`).
+- Write in the reader's language directly (see storytelling-standard `writing.md`).
 
 ### 5. Assemble and print
 
@@ -93,7 +93,7 @@ python build_guide.py                         # writes guide.html next to it
 node "$NS/scripts/print-pdf.mjs" guide.html "User guide (version 2 Dec 2026).pdf" --expect "Send draft to admin"
 ```
 
-`$NS` is the installed no-slop-standard folder. Its `references/render-pdf.md` covers setup.
+`$NS` is the installed storytelling-standard folder. Its `references/render-pdf.md` covers setup.
 
 ### 6. Claim audit (an independent pass, before general review)
 
